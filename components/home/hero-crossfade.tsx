@@ -109,8 +109,8 @@ export function HeroShowcase({
 
   return (
     <div className="relative flex flex-col lg:block lg:h-full">
-      {/* Right-hand photo stage (stacked below content on mobile, right ~68% canvas on desktop) */}
-      <div className="relative order-2 h-[300px] w-full overflow-hidden bg-navy sm:h-[360px] lg:absolute lg:inset-y-0 lg:left-[30%] lg:right-0 lg:order-none lg:h-auto">
+      {/* Right-hand photo stage (stacked below content on mobile, right ~70% canvas on desktop) */}
+      <div className="relative order-2 h-[300px] w-full overflow-hidden bg-navy sm:h-[360px] lg:absolute lg:inset-y-0 lg:left-[30%] lg:right-0 lg:order-none lg:h-auto lg:w-auto">
         {slides.map((slide, index) => {
           const isVisible = ready ? index === active : index === 0;
           return (

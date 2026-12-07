@@ -182,7 +182,7 @@ export async function Hero({
             as="span"
             className="block"
           />
-          <span className="relative inline-block pb-1">
+          <span className="relative mb-1 inline-block pb-2">
             <Editable
               k="home.hero.headline2"
               locale={locale}
